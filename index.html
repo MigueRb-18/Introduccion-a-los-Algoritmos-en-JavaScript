@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios Interactivos en JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Ejercicios Interactivos en JavaScript</h1>
+    <p>Por favor, ingresa los datos que te solicitaré para obtener los resultados deseados.</p>
+
+    <div class="seccion">
+        <h2>1. Ingreso de nombre.</h2>
+        <label for="nombre">Tu nombre:</label>
+        <input type="text" id="nombre" placeholder="Ingresa Tu nombre">
+        <button onclick="mostrarBienvenida()">Mostrar mensaje de bienvenida</button>
+    </div>
+
+    <div class="seccion">
+        <h2>2. Suma de dos números</h2>
+        <label for="num1">Número 1:</label>
+        <input type="number" id="num1" placeholder="Ingresa el primer número">
+        <label for="num2">Número 2:</label>
+        <input type="number" id="num2" placeholder="Ingresa el segundo número">
+        <button onclick="sumarNumeros()">Sumar</button>
+    </div>
+
+    <div class="seccion">
+        <h2>3. Área de un rectángulo</h2>
+        <label for="base">Base:</label>
+        <input type="number" id="base" placeholder="Ingresa la base">
+        <label for="altura">Altura:</label>
+        <input type="number" id="altura" placeholder="Ingresa la altura">
+        <button onclick="calcularArea()">Calcular área</button>
+    </div>
+
+    <div class="seccion">
+        <h2>4. Promedio de tres notas</h2>
+        <label for="nota1">Nota 1:</label>
+        <input type="number" id="nota1" step="0.1" placeholder="Ingresa la primera nota">
+        <label for="nota2">Nota 2:</label>
+        <input type="number" id="nota2" step="0.1" placeholder="Ingresa la segunda nota">
+        <label for="nota3">Nota 3:</label>
+        <input type="number" id="nota3" step="0.1" placeholder="Ingresa la tercera nota">
+        <button onclick="calcularPromedio()">Calcular promedio</button>
+    </div>
+
+    <div class="seccion">
+        <h2>5. Número par o impar</h2>
+        <label for="numero">Ingresa un número:</label>
+        <input type="number" id="numero" placeholder="Ingresa un número para saber si es par o impar">
+        <button onclick="parOImpar()">Ver si es par o impar</button>
+    </div>
+
+    <div class="seccion">
+        <h2>6. Clasificación por edad</h2>
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" placeholder="Ingresa tu edad">
+        <button onclick="clasificacionPorEdad()">Clasificación por edad</button>
+    </div>
+
+    <div class="seccion">
+        <h2>7. Contador de números del 1 al 10</h2>
+        <button onclick="contarNumeros()">Contar del 1 al 10</button>
+    </div>
+
+    <div class="seccion">
+        <h2>8. Tabla de multiplicar del 5</h2>
+        <button onclick="tablaMultiplicar()">Ver tabla del 5</button>
+    </div>
+
+    <div class="seccion">
+        <h2>9. Suma acumulativa</h2>
+        <button onclick="sumaAcumulativa()">Suma acumulativa del 1 al 5</button>
+    </div>
+
+    <div class="seccion">
+        <h2>10. Menú simple con opciones</h2>
+        <label for="opcion">Selecciona una opción:</label>
+        <select id="opcion">
+            <option value="1">Ver mensaje de bienvenida</option>
+            <option value="2">Calcular promedio</option>
+            <option value="3">Salir</option>
+        </select>
+        <button onclick="ejecutarMenu()">Ejecutar opción</button>
+    </div>
+
+    <div id="resultados"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

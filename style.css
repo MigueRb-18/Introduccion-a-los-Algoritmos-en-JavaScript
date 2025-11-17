@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+    padding: 20px;
+    line-height: 1.6;
+}
+h1 { color: #2c3e50; }
+h2 { color: #16a085; }
+.seccion {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+label {
+    display: block;
+    margin-top: 8px;
+    font-weight: bold;
+}
+input, button, select {
+    margin-top: 8px;
+    padding: 8px;
+    font-size: 1rem;
+}
+#resultados {
+    margin-top: 20px;
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+.resultado-bloque { margin-bottom: 12px; }
+pre { margin: 0; font-family: monospace; }
